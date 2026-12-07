@@ -5,7 +5,6 @@ from datetime import datetime, date, time, timedelta
 from .database import Base, engine, get_db
 from . import models as m, schemas as s
 from .security import hash_password, verify_password, issue_token, current_user, require_roles
-
 Base.metadata.create_all(bind=engine)
 app = FastAPI(title="Company Management — Full Management", version="2.0.0")
 
